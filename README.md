@@ -1,4 +1,6 @@
-## Hi there 👋
+# 👋 Hi, I'm Scott Greenup!
+
+This is a work in progress! 😆
 
 <!--
 **scottgreenup/scottgreenup** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
