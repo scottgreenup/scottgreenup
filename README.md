@@ -1,6 +1,4 @@
-# 👋 Hi, I'm Scott Greenup!
-
-# About me
+**👋 Hi, I'm Scott Greenup!**
 
 - I'm a backend and platform engineer from Australia.
 - I'm working at Atlassian on Jira's Issue Backend.
