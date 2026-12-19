@@ -1,6 +1,9 @@
 # 👋 Hi, I'm Scott Greenup!
 
-This is a work in progress! 😆
+# About me
+
+- I'm a backend and platform engineer from Australia.
+- I'm working at Atlassian on Jira's Issue Backend.
 
 <!--
 **scottgreenup/scottgreenup** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -15,4 +18,7 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
+- Languages and tools?
+- Desktop set up?
+- Stats?
 -->
